@@ -1,261 +1,101 @@
 {
-  "samsud dhuha": {
-    "ringkasan": "SAMSUD DHUHA - Total 4 task (7 hari): 3 Done, 0 In Progress, 1 To Do.",
+  "_periode": "WEEKLY - 7 hari terakhir",
+  "_total_daily": 805,
+  "_generated_at": "2026-12-03T22:06:26.258348+07:00",
+  "_total_filtered": 56,
+  "Unassigned": {
+    "ringkasan": "Unassigned",
     "menunggu": [
-      "UAT"
+      "SCRUM-871 PTR",
+      "SCRUM-870 Deploy to prod"
     ],
-    "angka": [
-      {
-        "label": "Task Done",
-        "nilai": "3 task"
-      },
-      {
-        "label": "Task In Progress",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Task To Do",
-        "nilai": "1 task"
-      },
-      {
-        "label": "Total Task",
-        "nilai": "4 task"
-      }
-    ]
-  },
-  "rafif.taqiuddin": {
-    "ringkasan": "RAFIF.TAQIUDDIN - Total 5 task (7 hari): 5 Done, 0 In Progress, 0 To Do.",
-    "menunggu": [],
-    "angka": [
-      {
-        "label": "Task Done",
-        "nilai": "5 task"
-      },
-      {
-        "label": "Task In Progress",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Task To Do",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Total Task",
-        "nilai": "5 task"
-      }
-    ]
-  },
-  "andrean revaldi": {
-    "ringkasan": "ANDREAN REVALDI - Total 16 task (7 hari): 15 Done, 1 In Progress, 0 To Do.",
-    "menunggu": [
-      "36/BAU/XI-2026 - UAT Danamon disburse"
-    ],
-    "angka": [
-      {
-        "label": "Task Done",
-        "nilai": "15 task"
-      },
-      {
-        "label": "Task In Progress",
-        "nilai": "1 task"
-      },
-      {
-        "label": "Task To Do",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Total Task",
-        "nilai": "16 task"
-      }
-    ]
-  },
-  "arif.amru": {
-    "ringkasan": "ARIF.AMRU - Total 19 task (7 hari): 19 Done, 0 In Progress, 0 To Do.",
-    "menunggu": [],
-    "angka": [
-      {
-        "label": "Task Done",
-        "nilai": "19 task"
-      },
-      {
-        "label": "Task In Progress",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Task To Do",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Total Task",
-        "nilai": "19 task"
-      }
-    ]
+    "selesai": []
   },
   "fransiscus.deddy": {
-    "ringkasan": "FRANSISCUS.DEDDY - Total 6 task (7 hari): 6 Done, 0 In Progress, 0 To Do.",
-    "menunggu": [],
-    "angka": [
-      {
-        "label": "Task Done",
-        "nilai": "6 task"
-      },
-      {
-        "label": "Task In Progress",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Task To Do",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Total Task",
-        "nilai": "6 task"
-      }
+    "ringkasan": "fransiscus.deddy",
+    "menunggu": [
+      "SCRUM-869 BI SNAP",
+      "SCRUM-868 UAT",
+      "SCRUM-867 SIT",
+      "SCRUM-865 14/PC/XII-2026 - Project Billway RTOL- Nobu",
+      "SCRUM-864 Uji Client Simulator"
+    ],
+    "selesai": [
+      "SCRUM-866 Integrasi Config",
+      "SCRUM-863 Uji Devsite"
     ]
   },
   "muhammad.ikhsanul": {
-    "ringkasan": "MUHAMMAD.IKHSANUL - Total 4 task (7 hari): 4 Done, 0 In Progress, 0 To Do.",
+    "ringkasan": "muhammad.ikhsanul",
+    "menunggu": [
+      "SCRUM-862 57/HF/XII-2026 - hide IP age rule from blocked withdrawal message",
+      "SCRUM-861 56/HF/XII-2026- make withdrawal IP age guard configurable via env",
+      "SCRUM-860 55/HF/XII-2026 - Accept quoted values for withdrawal IP age guard env",
+      "SCRUM-859 54/HF/XII-2026 - refresh balance cards after balance-changing actions & speed up dashboard balance queries",
+      "SCRUM-858 88/CR/XII-2026 - CR add feature ip age guard withdrawal",
+      "SCRUM-856 87/CR/XII-2026 - CR added validation time ip while withdrawal",
+      "SCRUM-855 86/CR/II-2026 - CR change merchant payment gateway switch only in edit mode",
+      "SCRUM-854 85/CR/XII-2026 - CR Send minimum amount on inacash e-wallet account validation",
+      "SCRUM-853 84/CR/XII-2026 - CR new feat disable/enable mid"
+    ],
+    "selesai": [
+      "SCRUM-838 57/HF/XII-2026 - limit merchant key reset to allowlisted emails",
+      "SCRUM-837 56/HF/XII-2026 - ⁠remove discord alert smoke test that posts to real webhooks",
+      "SCRUM-836 55/HF/XII-20276 - limit finance role assignment to allowlisted emails",
+      "SCRUM-835 54/HF/XII-2026 - allowlisted emails and restrict assignable roles"
+    ]
+  },
+  "muhammad.ramadhani": {
+    "ringkasan": "muhammad.ramadhani",
+    "menunggu": [
+      "SCRUM-857 88/CR/XII-2026 - CR added alert discord when validation failed"
+    ],
+    "selesai": []
+  },
+  "Andrean Revaldi": {
+    "ringkasan": "Andrean Revaldi",
     "menunggu": [],
-    "angka": [
-      {
-        "label": "Task Done",
-        "nilai": "4 task"
-      },
-      {
-        "label": "Task In Progress",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Task To Do",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Total Task",
-        "nilai": "4 task"
-      }
+    "selesai": [
+      "SCRUM-852 59/HF/XII-2027 - merchant qris page add filter by acquire and add row acquire on page and export v2",
+      "SCRUM-851 58/HF/XII-2026 - settlement page add filter by acquire",
+      "SCRUM-850 57/HF/XII-2026 - blacklist page v2",
+      "SCRUM-849 56/HF/XII-2026 - Whitelist by dashboard v2",
+      "SCRUM-848 55/HF/XII-2026 - merchant qris search v2",
+      "SCRUM-847 54/HF/XII-2026 - bug callback failed di report v2",
+      "SCRUM-834 53/HF/XII-2026 - pricegroup di detail member v2",
+      "SCRUM-816 Ujidevsite SNAP"
     ]
   },
-  "ina": {
-    "ringkasan": "INA - Total 1 task (7 hari): 0 Done, 0 In Progress, 1 To Do.",
+  "arif.amru": {
+    "ringkasan": "arif.amru",
     "menunggu": [
-      "Cek data Jira hari ini [2026-12-02]"
+      "SCRUM-845 60/BAU/XII-2026 - reporting HG",
+      "SCRUM-844 59/BAU/XII-2026 - ⁠⁠reporting TGP",
+      "SCRUM-842 57/BAU/XII-2026 - reporting disbursment ulfah",
+      "SCRUM-841 56/BAU?XII-2026 - data nobu nanas"
     ],
-    "angka": [
-      {
-        "label": "Task Done",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Task In Progress",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Task To Do",
-        "nilai": "1 task"
-      },
-      {
-        "label": "Total Task",
-        "nilai": "1 task"
-      }
+    "selesai": [
+      "SCRUM-846 61/BAU/XII-2026 - reporting Gita transaksi <100K n >100K",
+      "SCRUM-843 58/BAU/XII-2026 - reporting BI compliance",
+      "SCRUM-840 55/BAU/XII-2026 - sftp rintis",
+      "SCRUM-839 54/BAU/XII-2026 - ⁠reporting BI Domestik & Crossborder",
+      "SCRUM-833 53/BAU/XI-2026 - reporting Gita transaksi <100 Ribu dan >100 ribu",
+      "SCRUM-832 52/BAU/XI-2026 - Reporting BI Domestik & Crossborder",
+      "SCRUM-831 51/BAU/XI-2026 - Rekon sistem HG & INA 3 hari 2 malem",
+      "SCRUM-830 50/BAU/XI-2026 - Reporting BI weekly setiap kamis untuk comliance",
+      "SCRUM-829 49/BAU/XI-2026 - rekon sistem HG & INA 3 hari 2 malem",
+      "SCRUM-828 48/BAU/X!-2026- Pairing key buat rintis sama cari server whitelist IP",
+      "SCRUM-827 47/BAU/XI-2026 - Reporting BI weekly setiap kamis untuk finance",
+      "SCRUM-826 46/BAU/XI-2026 - Rekonsiliasi withdrawal data 1-12 Nov",
+      "SCRUM-825 45/BAU/XI-2026 - Rekon sistem HG & INA 3 hari 2 malem",
+      "SCRUM-824 44/BAU/XI-2026 - Support report",
+      "SCRUM-823 43/BAU/XI-2026 - Rekon system HG dan INA 3 hari 2 malam",
+      "SCRUM-822 42/BAU/XI-2026 - Report withdrawal untuk period 1-12 Nov 2026",
+      "SCRUM-821 41/BAU/XI-2026 - Reporting BI compliance",
+      "SCRUM-820 40/BAU/XI-2026 - Reporting TGP",
+      "SCRUM-819 39/BAU/XI-2026 - Reporting HG",
+      "SCRUM-818 38/BAU/XI-2026 - Reporting trx < 100 ribu dan > 100 ribu",
+      "SCRUM-817 37/BAU/XI-2026 - Reporting BI domestik & crossborder"
     ]
-  },
-  "jojo": {
-    "ringkasan": "JOJO - Total 1 task (7 hari): 0 Done, 0 In Progress, 1 To Do.",
-    "menunggu": [
-      "Setujui hasil analisa kebutuhan [2026-12-02]"
-    ],
-    "angka": [
-      {
-        "label": "Task Done",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Task In Progress",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Task To Do",
-        "nilai": "1 task"
-      },
-      {
-        "label": "Total Task",
-        "nilai": "1 task"
-      }
-    ]
-  },
-  "ian": {
-    "ringkasan": "IAN - Total 1 task (7 hari): 1 Done, 0 In Progress, 0 To Do.",
-    "menunggu": [],
-    "angka": [
-      {
-        "label": "Task Done",
-        "nilai": "1 task"
-      },
-      {
-        "label": "Task In Progress",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Task To Do",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Total Task",
-        "nilai": "1 task"
-      }
-    ]
-  },
-  "budi": {
-    "ringkasan": "BUDI - Total 1 task (7 hari): 0 Done, 0 In Progress, 1 To Do.",
-    "menunggu": [
-      "Review hasil development hari ini [2026-12-02]"
-    ],
-    "angka": [
-      {
-        "label": "Task Done",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Task In Progress",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Task To Do",
-        "nilai": "1 task"
-      },
-      {
-        "label": "Total Task",
-        "nilai": "1 task"
-      }
-    ]
-  },
-  "faisal": {
-    "ringkasan": "FAISAL - Total 1 task (7 hari): 0 Done, 1 In Progress, 0 To Do.",
-    "menunggu": [
-      "Review 59 issue SCRUM - DAILY - HARI INI [2026-12-02]"
-    ],
-    "angka": [
-      {
-        "label": "Task Done",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Task In Progress",
-        "nilai": "1 task"
-      },
-      {
-        "label": "Task To Do",
-        "nilai": "0 task"
-      },
-      {
-        "label": "Total Task",
-        "nilai": "1 task"
-      }
-    ]
-  },
-  "_periode": "WEEKLY - 7 HARI TERAKHIR",
-  "_generated_at": "2026-12-02T04:45:51.168897",
-  "_source": "aggregated from laporan.json active_tasks - dedup + live_status - read only",
-  "_total_filtered": 59,
-  "_total_daily": 64
+  }
 }
