@@ -1,0 +1,28 @@
+# backup & rusak
+*.bak
+*.bak-*
+*.RUSAK*
+*.bak.*
+*.GOOD-*
+*.SIMPEL-*
+
+# log & sampah
+*.log
+30
+test.html
+.DS_Store
+__pycache__/
+
+# foto - jangan push ke git, berat
+*.png
+*.jpg
+*.jpeg
+
+# script lokal - jangan push
+auto_sync.sh
+sync_all.sh
+start.sh
+start.command
+auto_sync.log
+*.bak2*
+update_laporan.py.bak2*
