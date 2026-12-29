@@ -22,7 +22,7 @@ def fetch_jira(jql):
     issues, next_page_token = [], None
     while True:
         params = {"jql": jql, "maxResults": 100,
-                  "fields": "summary,assignee,project,status,issuetype,parent,created,updated,duedate"}
+                  "fields": "summary,assignee,project,status,issuetype,parent,created,updated,duedate,customfield_10020"}
         if next_page_token:
             params["nextPageToken"] = next_page_token
         r = requests.get(f"{JIRA_BASE}/rest/api/3/search/jql", auth=(JIRA_EMAIL, JIRA_TOKEN),
@@ -49,7 +49,7 @@ def map_status(s):
 
 # JQL = sama konsepnya kayak email: yang aktif + yang ke-update 30 hari terakhir
 # biar Dashboard ga kosong + ga keisi tiket tahun lalu yang udah Done
-jql = "project = SCRUM AND (status NOT IN (Done, Closed) OR updated >= -30d) ORDER BY updated DESC"
+jql = 'project = SCRUM AND Sprint = "SCRUM Sprint 7" ORDER BY updated DESC'
 issues = fetch_jira(jql)
 print(f"Jira real: {len(issues)} issues, JQL={jql}")
 
@@ -58,7 +58,12 @@ for iss in issues:
     f = iss.get("fields", {}) or {}
     ass = f.get("assignee") or {}
     st = (f.get("status") or {}).get("name", "")
+    _sprints = f.get("customfield_10020") or []
+    _sprint_name = ""
+    if isinstance(_sprints, list) and _sprints:
+        _sprint_name = (_sprints[-1].get("name","") if isinstance(_sprints[-1], dict) else "")
     tasks.append({
+        "sprint": _sprint_name,
         "id": iss.get("key"),
         "title": f.get("summary", ""),
         "assignee": ass.get("displayName", "Unassigned") if isinstance(ass, dict) else "Unassigned",
@@ -73,30 +78,30 @@ for iss in issues:
         "profile": "jira",
     })
 
-# --- AI Agent tetap dari 9130, tapi PISAH, ga dicampur ke active_tasks ---
-ai_agent_tasks, ai_team = [], []
-try:
-    r = requests.get("http://127.0.0.1:9130/api/team-status", timeout=5)
-    teams = r.json().get("teams", [])
-    for t in teams:
-        ai_agent_tasks.append({"id": f"SCRUM-DAILY-{t.get('name','').upper()}-{today}",
-            "title": f"{t.get('name','')} - {t.get('status','')}", "assignee": t.get("name",""),
-            "status": map_status(t.get("status","")), "date": today,
-            "created_at": now.isoformat(), "profile": t.get("profile",""),
-            "live_status": t.get("status"), "counts": t.get("counts")})
-        ai_team.append({"profile": t.get("profile"), "name": t.get("name"),
-            "assignee": t.get("assignee"), "zone": t.get("zone"), "status": t.get("status"),
-            "counts": t.get("counts")})
-    print(f"9130 OK: {len(teams)} team -> ai_agent_tasks {len(ai_agent_tasks)}")
-except Exception as e:
-    print(f"9130 gagal ({e}), ai_agent_tasks dikosongin, Jira tetap ditulis")
-
-todo = sum(1 for x in tasks if x["status"] == "To Do")
-prog = sum(1 for x in tasks if x["status"] == "In Progress")
-done = sum(1 for x in tasks if x["status"] == "Done")
+# --- AI Agent LANGSUNG dari Jira, TANPA 9130 ---
+from collections import Counter, defaultdict
+ai_team, ai_agent_tasks = [], []
+by_user = defaultdict(list)
+for it in issues:
+    by_user[(it.get("fields",{}).get("assignee") or {}).get("displayName","-")].append(it)
+for name, lst in sorted(by_user.items()):
+    c = Counter()
+    for it in lst:
+        st = (it.get("fields",{}).get("status") or {}).get("name","")
+        c[st]+=1
+    total=len(lst); done=c.get("Done",0)
+    ai_team.append({"profile":"jira","name":name,"total":total,"done":done,"todo":c.get("To Do",0),"in_progress":c.get("In Progress",0),"ringkasan": f"{name} - Jira {today}: {total} issue, {done} Done ({(done/total*100 if total else 0):.1f}%). Data Jira real langsung, tanpa 9130."})
+    for it in lst[:5]:
+        f=it.get("fields",{})
+        ai_agent_tasks.append({"id":it.get("key"),"agent":name,"kegiatan":f.get("summary",""),"status":(f.get("status") or {}).get("name",""),"tanggal":today,"detail":f.get("summary",""),"profile":"jira"})
+print(f"Jira-direct AI team: {len(ai_team)} assignee -> ai_agent_tasks {len(ai_agent_tasks)}")
+todo = sum(1 for x in tasks if x.get("status")=="To Do")
+prog = sum(1 for x in tasks if x.get("status")=="In Progress")
+done = sum(1 for x in tasks if x.get("status")=="Done")
 data_out = {
-    "updated_at": now.isoformat(), "tanggal": today,
-    "source": "Jira real via rest/api/3/search/jql + Hermes 9130 AI Agent (pisah)",
+    "updated_at": now.isoformat(),
+    "tanggal": today,
+    "source": "Jira real via rest/api/3/search/jql - AI Agent langsung dari Jira, tanpa 9130",
     "dashboard": {"total": len(tasks), "todo": todo, "in_progress": prog, "done": done},
     "summary": {"total": len(tasks), "todo": todo, "in_progress": prog, "done": done},
     "active_tasks": tasks,
@@ -113,3 +118,47 @@ for o in outs:
     tmp.write_text(json.dumps(data_out, ensure_ascii=False, indent=2))
     tmp.replace(o)  # atomic: browser gak pernah liat file setengah
     print(f"OK -> {o} | total {len(tasks)} | To Do {todo} | In Progress {prog} | Done {done}")
+
+# --- OPSI C: Weekly/Monthly REAL dari Jira (bukan copy Daily) ---
+def build_tasks(issues):
+    out = []
+    for iss in issues:
+        f = iss.get("fields", {}) or {}
+        ass = f.get("assignee") or {}
+        st = (f.get("status") or {}).get("name", "")
+        _sprints = f.get("customfield_10020") or []
+        _sprint_name = ""
+        if isinstance(_sprints, list) and _sprints:
+            _sprint_name = (_sprints[-1].get("name","") if isinstance(_sprints[-1], dict) else "")
+        out.append({
+            "sprint": _sprint_name, "id": iss.get("key"), "title": f.get("summary", ""),
+            "assignee": ass.get("displayName", "Unassigned") if isinstance(ass, dict) else "Unassigned",
+            "status": map_status(st), "jira_status": st,
+            "issuetype": (f.get("issuetype") or {}).get("name", ""),
+            "project": (f.get("project") or {}).get("key", "SCRUM"),
+            "date": str(f.get("updated", ""))[:10] or today,
+            "created_at": f.get("created", now.isoformat()),
+            "updated_at": f.get("updated", now.isoformat()),
+            "detail": f.get("summary", ""), "profile": "jira",
+        })
+    return out
+def write_period(fname, jql_period, periode_label):
+    iss = fetch_jira(jql_period)
+    tks = build_tasks(iss)
+    todo_p = sum(1 for x in tks if x["status"] == "To Do")
+    prog_p = sum(1 for x in tks if x["status"] == "In Progress")
+    done_p = sum(1 for x in tks if x["status"] == "Done")
+    d = {"updated_at": now.isoformat(), "tanggal": today, "_periode": periode_label,
+        "_source": f"Jira real via {jql_period}",
+        "source": f"Jira real via rest/api/3/search/jql - {periode_label}",
+        "dashboard": {"total": len(tks), "todo": todo_p, "in_progress": prog_p, "done": done_p},
+        "summary": {"total": len(tks), "todo": todo_p, "in_progress": prog_p, "done": done_p},
+        "active_tasks": tks, "board": tks, "report": tks,
+        "ai_team": ai_team, "ai_agent_tasks": ai_agent_tasks}
+    o = Path(f"/Users/a.faisal/.hermes/team-office-web/it-dashboard-public/{fname}")
+    tmp = o.with_suffix('.json.tmp')
+    tmp.write_text(json.dumps(d, ensure_ascii=False, indent=2))
+    tmp.replace(o)
+    print(f"OK {periode_label} -> total {len(tks)} | To Do {todo_p} | In Progress {prog_p} | Done {done_p}")
+write_period("laporan-weekly.json", 'project = SCRUM AND updated >= -7d ORDER BY updated DESC', "WEEKLY - 7 hari terakhir (semua sprint, real Jira)")
+write_period("laporan-monthly.json", 'project = SCRUM AND updated >= -30d ORDER BY updated DESC', "MONTHLY - 30 hari terakhir (semua sprint, real Jira)")

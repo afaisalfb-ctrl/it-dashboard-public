@@ -1,6 +1,6 @@
 import json, re, subprocess, time, os
 from datetime import datetime, timezone, timedelta, date
-GATEWAY="http://127.0.0.1:9130/api/team-status"
+GATEWAY="DISABLED - pakai laporan.json Sprint 7"
 WIB=timezone(timedelta(hours=7))
 def parse(raw):
     m=re.search(r"SCRUM-\d+", str(raw.get("title",""))+" "+str(raw.get("id","")))

@@ -26,3 +26,11 @@ start.command
 auto_sync.log
 *.bak2*
 update_laporan.py.bak2*
+
+# data generate lokal & duplikat
+chat_log.json
+chat_live.py
+archive/
+proyek-data.json
+proyek-data-RESTORE-*.json
+*.disabled
