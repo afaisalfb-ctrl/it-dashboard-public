@@ -1,0 +1,452 @@
+{
+  "updated_at": "2026-12-29T22:05:16.961330+07:00",
+  "tanggal": "2026-12-29",
+  "_periode": "WEEKLY - 7 hari terakhir (semua sprint, real Jira)",
+  "_source": "Jira real via project = SCRUM AND updated >= -7d ORDER BY updated DESC",
+  "source": "Jira real via rest/api/3/search/jql - WEEKLY - 7 hari terakhir (semua sprint, real Jira)",
+  "dashboard": {
+    "total": 4,
+    "todo": 2,
+    "in_progress": 1,
+    "done": 1
+  },
+  "summary": {
+    "total": 4,
+    "todo": 2,
+    "in_progress": 1,
+    "done": 1
+  },
+  "active_tasks": [
+    {
+      "sprint": "SCRUM Sprint 8",
+      "id": "SCRUM-870",
+      "title": "Deploy to prod",
+      "assignee": "rafif.taqiuddin",
+      "status": "Done",
+      "jira_status": "Done",
+      "issuetype": "Task",
+      "project": "SCRUM",
+      "date": "2026-12-23",
+      "created_at": "2026-12-03T12:11:10.424+0700",
+      "updated_at": "2026-12-23T10:49:17.198+0700",
+      "detail": "Deploy to prod",
+      "profile": "jira"
+    },
+    {
+      "sprint": "SCRUM Sprint 8",
+      "id": "SCRUM-871",
+      "title": "PTR",
+      "assignee": "rafif.taqiuddin",
+      "status": "In Progress",
+      "jira_status": "In Progress",
+      "issuetype": "Task",
+      "project": "SCRUM",
+      "date": "2026-12-23",
+      "created_at": "2026-12-03T12:11:12.357+0700",
+      "updated_at": "2026-12-23T10:49:16.900+0700",
+      "detail": "PTR",
+      "profile": "jira"
+    },
+    {
+      "sprint": "",
+      "id": "SCRUM-962",
+      "title": "PTR",
+      "assignee": "rafif.taqiuddin",
+      "status": "To Do",
+      "jira_status": "To Do",
+      "issuetype": "Task",
+      "project": "SCRUM",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23T10:46:32.544+0700",
+      "updated_at": "2026-12-23T10:46:38.282+0700",
+      "detail": "PTR",
+      "profile": "jira"
+    },
+    {
+      "sprint": "",
+      "id": "SCRUM-961",
+      "title": "Deploy production",
+      "assignee": "rafif.taqiuddin",
+      "status": "To Do",
+      "jira_status": "To Do",
+      "issuetype": "Task",
+      "project": "SCRUM",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23T10:46:18.689+0700",
+      "updated_at": "2026-12-23T10:46:25.761+0700",
+      "detail": "Deploy production",
+      "profile": "jira"
+    }
+  ],
+  "board": [
+    {
+      "sprint": "SCRUM Sprint 8",
+      "id": "SCRUM-870",
+      "title": "Deploy to prod",
+      "assignee": "rafif.taqiuddin",
+      "status": "Done",
+      "jira_status": "Done",
+      "issuetype": "Task",
+      "project": "SCRUM",
+      "date": "2026-12-23",
+      "created_at": "2026-12-03T12:11:10.424+0700",
+      "updated_at": "2026-12-23T10:49:17.198+0700",
+      "detail": "Deploy to prod",
+      "profile": "jira"
+    },
+    {
+      "sprint": "SCRUM Sprint 8",
+      "id": "SCRUM-871",
+      "title": "PTR",
+      "assignee": "rafif.taqiuddin",
+      "status": "In Progress",
+      "jira_status": "In Progress",
+      "issuetype": "Task",
+      "project": "SCRUM",
+      "date": "2026-12-23",
+      "created_at": "2026-12-03T12:11:12.357+0700",
+      "updated_at": "2026-12-23T10:49:16.900+0700",
+      "detail": "PTR",
+      "profile": "jira"
+    },
+    {
+      "sprint": "",
+      "id": "SCRUM-962",
+      "title": "PTR",
+      "assignee": "rafif.taqiuddin",
+      "status": "To Do",
+      "jira_status": "To Do",
+      "issuetype": "Task",
+      "project": "SCRUM",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23T10:46:32.544+0700",
+      "updated_at": "2026-12-23T10:46:38.282+0700",
+      "detail": "PTR",
+      "profile": "jira"
+    },
+    {
+      "sprint": "",
+      "id": "SCRUM-961",
+      "title": "Deploy production",
+      "assignee": "rafif.taqiuddin",
+      "status": "To Do",
+      "jira_status": "To Do",
+      "issuetype": "Task",
+      "project": "SCRUM",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23T10:46:18.689+0700",
+      "updated_at": "2026-12-23T10:46:25.761+0700",
+      "detail": "Deploy production",
+      "profile": "jira"
+    }
+  ],
+  "report": [
+    {
+      "sprint": "SCRUM Sprint 8",
+      "id": "SCRUM-870",
+      "title": "Deploy to prod",
+      "assignee": "rafif.taqiuddin",
+      "status": "Done",
+      "jira_status": "Done",
+      "issuetype": "Task",
+      "project": "SCRUM",
+      "date": "2026-12-23",
+      "created_at": "2026-12-03T12:11:10.424+0700",
+      "updated_at": "2026-12-23T10:49:17.198+0700",
+      "detail": "Deploy to prod",
+      "profile": "jira"
+    },
+    {
+      "sprint": "SCRUM Sprint 8",
+      "id": "SCRUM-871",
+      "title": "PTR",
+      "assignee": "rafif.taqiuddin",
+      "status": "In Progress",
+      "jira_status": "In Progress",
+      "issuetype": "Task",
+      "project": "SCRUM",
+      "date": "2026-12-23",
+      "created_at": "2026-12-03T12:11:12.357+0700",
+      "updated_at": "2026-12-23T10:49:16.900+0700",
+      "detail": "PTR",
+      "profile": "jira"
+    },
+    {
+      "sprint": "",
+      "id": "SCRUM-962",
+      "title": "PTR",
+      "assignee": "rafif.taqiuddin",
+      "status": "To Do",
+      "jira_status": "To Do",
+      "issuetype": "Task",
+      "project": "SCRUM",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23T10:46:32.544+0700",
+      "updated_at": "2026-12-23T10:46:38.282+0700",
+      "detail": "PTR",
+      "profile": "jira"
+    },
+    {
+      "sprint": "",
+      "id": "SCRUM-961",
+      "title": "Deploy production",
+      "assignee": "rafif.taqiuddin",
+      "status": "To Do",
+      "jira_status": "To Do",
+      "issuetype": "Task",
+      "project": "SCRUM",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23T10:46:18.689+0700",
+      "updated_at": "2026-12-23T10:46:25.761+0700",
+      "detail": "Deploy production",
+      "profile": "jira"
+    }
+  ],
+  "ai_team": [
+    {
+      "profile": "jira",
+      "name": "Andrean Revaldi",
+      "total": 1,
+      "done": 1,
+      "todo": 0,
+      "in_progress": 0,
+      "ringkasan": "Andrean Revaldi - Jira 2026-12-29: 1 issue, 1 Done (100.0%). Data Jira real langsung, tanpa 9130."
+    },
+    {
+      "profile": "jira",
+      "name": "Samsud Dhuha",
+      "total": 3,
+      "done": 0,
+      "todo": 1,
+      "in_progress": 2,
+      "ringkasan": "Samsud Dhuha - Jira 2026-12-29: 3 issue, 0 Done (0.0%). Data Jira real langsung, tanpa 9130."
+    },
+    {
+      "profile": "jira",
+      "name": "arif.amru",
+      "total": 43,
+      "done": 43,
+      "todo": 0,
+      "in_progress": 0,
+      "ringkasan": "arif.amru - Jira 2026-12-29: 43 issue, 43 Done (100.0%). Data Jira real langsung, tanpa 9130."
+    },
+    {
+      "profile": "jira",
+      "name": "fransiscus.deddy",
+      "total": 12,
+      "done": 11,
+      "todo": 0,
+      "in_progress": 1,
+      "ringkasan": "fransiscus.deddy - Jira 2026-12-29: 12 issue, 11 Done (91.7%). Data Jira real langsung, tanpa 9130."
+    },
+    {
+      "profile": "jira",
+      "name": "muhammad.ikhsanul",
+      "total": 39,
+      "done": 39,
+      "todo": 0,
+      "in_progress": 0,
+      "ringkasan": "muhammad.ikhsanul - Jira 2026-12-29: 39 issue, 39 Done (100.0%). Data Jira real langsung, tanpa 9130."
+    },
+    {
+      "profile": "jira",
+      "name": "rafif.taqiuddin",
+      "total": 2,
+      "done": 2,
+      "todo": 0,
+      "in_progress": 0,
+      "ringkasan": "rafif.taqiuddin - Jira 2026-12-29: 2 issue, 2 Done (100.0%). Data Jira real langsung, tanpa 9130."
+    }
+  ],
+  "ai_agent_tasks": [
+    {
+      "id": "SCRUM-782",
+      "agent": "Andrean Revaldi",
+      "kegiatan": "36/BAU/XI-2026 - UAT Danamon disburse",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "36/BAU/XI-2026 - UAT Danamon disburse",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-548",
+      "agent": "Samsud Dhuha",
+      "kegiatan": "Integrasi",
+      "status": "In Progress",
+      "tanggal": "2026-12-29",
+      "detail": "Integrasi",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-714",
+      "agent": "Samsud Dhuha",
+      "kegiatan": "UAT",
+      "status": "To Do",
+      "tanggal": "2026-12-29",
+      "detail": "UAT",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-756",
+      "agent": "Samsud Dhuha",
+      "kegiatan": "Integrasi Apps",
+      "status": "In Progress",
+      "tanggal": "2026-12-29",
+      "detail": "Integrasi Apps",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-960",
+      "agent": "arif.amru",
+      "kegiatan": "87/BAU/XII-2026 akses vpn, grafana HG ke mas dwi",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "87/BAU/XII-2026 akses vpn, grafana HG ke mas dwi",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-959",
+      "agent": "arif.amru",
+      "kegiatan": "86/BAU/XII-2026 Invite mas imam ke channel #daily-jiraa",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "86/BAU/XII-2026 Invite mas imam ke channel #daily-jiraa",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-958",
+      "agent": "arif.amru",
+      "kegiatan": "85/BAU/XII-2026 - Data BI Weekly All Merchant Agregator ke Gita",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "85/BAU/XII-2026 - Data BI Weekly All Merchant Agregator ke Gita",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-957",
+      "agent": "arif.amru",
+      "kegiatan": "84/BAU/XII-2026 - rekap withdrawal bulan november nx gold by gita",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "84/BAU/XII-2026 - rekap withdrawal bulan november nx gold by gita",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-956",
+      "agent": "arif.amru",
+      "kegiatan": "83/BAU/XII-2026 - data BI weekly 8 merchant by sandra",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "83/BAU/XII-2026 - data BI weekly 8 merchant by sandra",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-924",
+      "agent": "fransiscus.deddy",
+      "kegiatan": "Deploy production",
+      "status": "In Progress",
+      "tanggal": "2026-12-29",
+      "detail": "Deploy production",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-923",
+      "agent": "fransiscus.deddy",
+      "kegiatan": "UAT",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "UAT",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-922",
+      "agent": "fransiscus.deddy",
+      "kegiatan": "Develoipment",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "Develoipment",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-814",
+      "agent": "fransiscus.deddy",
+      "kegiatan": "BI Snap",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "BI Snap",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-867",
+      "agent": "fransiscus.deddy",
+      "kegiatan": "SIT",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "SIT",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-931",
+      "agent": "muhammad.ikhsanul",
+      "kegiatan": "Development BE",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "Development BE",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-932",
+      "agent": "muhammad.ikhsanul",
+      "kegiatan": "Integrasi",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "Integrasi",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-933",
+      "agent": "muhammad.ikhsanul",
+      "kegiatan": "SIT",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "SIT",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-934",
+      "agent": "muhammad.ikhsanul",
+      "kegiatan": "Deploy production",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "Deploy production",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-906",
+      "agent": "muhammad.ikhsanul",
+      "kegiatan": "Development BE",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "Development BE",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-873",
+      "agent": "rafif.taqiuddin",
+      "kegiatan": "UAT",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "UAT",
+      "profile": "jira"
+    },
+    {
+      "id": "SCRUM-733",
+      "agent": "rafif.taqiuddin",
+      "kegiatan": "SIT",
+      "status": "Done",
+      "tanggal": "2026-12-29",
+      "detail": "SIT",
+      "profile": "jira"
+    }
+  ]
+}
