@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:36:36.953288",
+  "updated_at": "2026-12-30T03:02:45.136652",
   "source": "5174 / run_daily.sh",
   "active_tasks": [
     {
@@ -7,42 +7,42 @@
       "title": "Integrasi",
       "status": "In Progress",
       "assignee": "Samsud Dhuha",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-714",
       "title": "UAT",
       "status": "To Do",
       "assignee": "Samsud Dhuha",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-756",
       "title": "Integrasi Apps",
       "status": "In Progress",
       "assignee": "Samsud Dhuha",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-870",
       "title": "Deploy to prod",
       "status": "Done",
       "assignee": "rafif.taqiuddin",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-871",
       "title": "PTR",
       "status": "In Progress",
       "assignee": "rafif.taqiuddin",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-924",
       "title": "Deploy production",
       "status": "In Progress",
       "assignee": "fransiscus.deddy",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     }
   ],
   "dashboard": {
@@ -57,42 +57,42 @@
       "title": "Integrasi",
       "status": "In Progress",
       "assignee": "Samsud Dhuha",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-714",
       "title": "UAT",
       "status": "To Do",
       "assignee": "Samsud Dhuha",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-756",
       "title": "Integrasi Apps",
       "status": "In Progress",
       "assignee": "Samsud Dhuha",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-870",
       "title": "Deploy to prod",
       "status": "Done",
       "assignee": "rafif.taqiuddin",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-871",
       "title": "PTR",
       "status": "In Progress",
       "assignee": "rafif.taqiuddin",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-924",
       "title": "Deploy production",
       "status": "In Progress",
       "assignee": "fransiscus.deddy",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     }
   ],
   "report": [
@@ -101,42 +101,42 @@
       "title": "Integrasi",
       "status": "In Progress",
       "assignee": "Samsud Dhuha",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-714",
       "title": "UAT",
       "status": "To Do",
       "assignee": "Samsud Dhuha",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-756",
       "title": "Integrasi Apps",
       "status": "In Progress",
       "assignee": "Samsud Dhuha",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-870",
       "title": "Deploy to prod",
       "status": "Done",
       "assignee": "rafif.taqiuddin",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-871",
       "title": "PTR",
       "status": "In Progress",
       "assignee": "rafif.taqiuddin",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "SCRUM-924",
       "title": "Deploy production",
       "status": "In Progress",
       "assignee": "fransiscus.deddy",
-      "updated": "2026-12-29"
+      "updated": "2026-12-30"
     }
   ],
   "ai_team": [
@@ -144,7 +144,7 @@
       "name": "Ian",
       "role": "AI Agent",
       "active_tasks": 6,
-      "last_sync": "2026-12-29T23:36:36.953292"
+      "last_sync": "2026-12-30T03:02:45.136656"
     }
   ]
 }

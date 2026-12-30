@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T23:35:50.052617+07:00",
-  "tanggal": "2026-12-29",
+  "updated_at": "2026-12-30T02:47:01.446894+07:00",
+  "tanggal": "2026-12-30",
   "_periode": "WEEKLY - 7 hari terakhir (semua sprint, real Jira)",
   "_source": "Jira real via project = SCRUM AND updated >= -7d ORDER BY updated DESC",
   "source": "Jira real via rest/api/3/search/jql - WEEKLY - 7 hari terakhir (semua sprint, real Jira)",
@@ -210,7 +210,7 @@
       "done": 1,
       "todo": 0,
       "in_progress": 0,
-      "ringkasan": "Andrean Revaldi - Jira 2026-12-29: 1 issue, 1 Done (100.0%). Data Jira real langsung, tanpa 9130."
+      "ringkasan": "Andrean Revaldi - Jira 2026-12-30: 1 issue, 1 Done (100.0%). Data Jira real langsung, tanpa 9130."
     },
     {
       "profile": "jira",
@@ -219,7 +219,7 @@
       "done": 0,
       "todo": 1,
       "in_progress": 2,
-      "ringkasan": "Samsud Dhuha - Jira 2026-12-29: 3 issue, 0 Done (0.0%). Data Jira real langsung, tanpa 9130."
+      "ringkasan": "Samsud Dhuha - Jira 2026-12-30: 3 issue, 0 Done (0.0%). Data Jira real langsung, tanpa 9130."
     },
     {
       "profile": "jira",
@@ -228,7 +228,7 @@
       "done": 43,
       "todo": 0,
       "in_progress": 0,
-      "ringkasan": "arif.amru - Jira 2026-12-29: 43 issue, 43 Done (100.0%). Data Jira real langsung, tanpa 9130."
+      "ringkasan": "arif.amru - Jira 2026-12-30: 43 issue, 43 Done (100.0%). Data Jira real langsung, tanpa 9130."
     },
     {
       "profile": "jira",
@@ -237,7 +237,7 @@
       "done": 11,
       "todo": 0,
       "in_progress": 1,
-      "ringkasan": "fransiscus.deddy - Jira 2026-12-29: 12 issue, 11 Done (91.7%). Data Jira real langsung, tanpa 9130."
+      "ringkasan": "fransiscus.deddy - Jira 2026-12-30: 12 issue, 11 Done (91.7%). Data Jira real langsung, tanpa 9130."
     },
     {
       "profile": "jira",
@@ -246,7 +246,7 @@
       "done": 39,
       "todo": 0,
       "in_progress": 0,
-      "ringkasan": "muhammad.ikhsanul - Jira 2026-12-29: 39 issue, 39 Done (100.0%). Data Jira real langsung, tanpa 9130."
+      "ringkasan": "muhammad.ikhsanul - Jira 2026-12-30: 39 issue, 39 Done (100.0%). Data Jira real langsung, tanpa 9130."
     },
     {
       "profile": "jira",
@@ -255,7 +255,7 @@
       "done": 2,
       "todo": 0,
       "in_progress": 0,
-      "ringkasan": "rafif.taqiuddin - Jira 2026-12-29: 2 issue, 2 Done (100.0%). Data Jira real langsung, tanpa 9130."
+      "ringkasan": "rafif.taqiuddin - Jira 2026-12-30: 2 issue, 2 Done (100.0%). Data Jira real langsung, tanpa 9130."
     }
   ],
   "ai_agent_tasks": [
@@ -264,7 +264,7 @@
       "agent": "Andrean Revaldi",
       "kegiatan": "36/BAU/XI-2026 - UAT Danamon disburse",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "36/BAU/XI-2026 - UAT Danamon disburse",
       "profile": "jira"
     },
@@ -273,7 +273,7 @@
       "agent": "Samsud Dhuha",
       "kegiatan": "Integrasi",
       "status": "In Progress",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "Integrasi",
       "profile": "jira"
     },
@@ -282,7 +282,7 @@
       "agent": "Samsud Dhuha",
       "kegiatan": "UAT",
       "status": "To Do",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "UAT",
       "profile": "jira"
     },
@@ -291,7 +291,7 @@
       "agent": "Samsud Dhuha",
       "kegiatan": "Integrasi Apps",
       "status": "In Progress",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "Integrasi Apps",
       "profile": "jira"
     },
@@ -300,7 +300,7 @@
       "agent": "arif.amru",
       "kegiatan": "87/BAU/XII-2026 akses vpn, grafana HG ke mas dwi",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "87/BAU/XII-2026 akses vpn, grafana HG ke mas dwi",
       "profile": "jira"
     },
@@ -309,7 +309,7 @@
       "agent": "arif.amru",
       "kegiatan": "86/BAU/XII-2026 Invite mas imam ke channel #daily-jiraa",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "86/BAU/XII-2026 Invite mas imam ke channel #daily-jiraa",
       "profile": "jira"
     },
@@ -318,7 +318,7 @@
       "agent": "arif.amru",
       "kegiatan": "85/BAU/XII-2026 - Data BI Weekly All Merchant Agregator ke Gita",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "85/BAU/XII-2026 - Data BI Weekly All Merchant Agregator ke Gita",
       "profile": "jira"
     },
@@ -327,7 +327,7 @@
       "agent": "arif.amru",
       "kegiatan": "84/BAU/XII-2026 - rekap withdrawal bulan november nx gold by gita",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "84/BAU/XII-2026 - rekap withdrawal bulan november nx gold by gita",
       "profile": "jira"
     },
@@ -336,7 +336,7 @@
       "agent": "arif.amru",
       "kegiatan": "83/BAU/XII-2026 - data BI weekly 8 merchant by sandra",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "83/BAU/XII-2026 - data BI weekly 8 merchant by sandra",
       "profile": "jira"
     },
@@ -345,7 +345,7 @@
       "agent": "fransiscus.deddy",
       "kegiatan": "Deploy production",
       "status": "In Progress",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "Deploy production",
       "profile": "jira"
     },
@@ -354,7 +354,7 @@
       "agent": "fransiscus.deddy",
       "kegiatan": "UAT",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "UAT",
       "profile": "jira"
     },
@@ -363,7 +363,7 @@
       "agent": "fransiscus.deddy",
       "kegiatan": "Develoipment",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "Develoipment",
       "profile": "jira"
     },
@@ -372,7 +372,7 @@
       "agent": "fransiscus.deddy",
       "kegiatan": "BI Snap",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "BI Snap",
       "profile": "jira"
     },
@@ -381,7 +381,7 @@
       "agent": "fransiscus.deddy",
       "kegiatan": "SIT",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "SIT",
       "profile": "jira"
     },
@@ -390,7 +390,7 @@
       "agent": "muhammad.ikhsanul",
       "kegiatan": "Development BE",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "Development BE",
       "profile": "jira"
     },
@@ -399,7 +399,7 @@
       "agent": "muhammad.ikhsanul",
       "kegiatan": "Integrasi",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "Integrasi",
       "profile": "jira"
     },
@@ -408,7 +408,7 @@
       "agent": "muhammad.ikhsanul",
       "kegiatan": "SIT",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "SIT",
       "profile": "jira"
     },
@@ -417,7 +417,7 @@
       "agent": "muhammad.ikhsanul",
       "kegiatan": "Deploy production",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "Deploy production",
       "profile": "jira"
     },
@@ -426,7 +426,7 @@
       "agent": "muhammad.ikhsanul",
       "kegiatan": "Development BE",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "Development BE",
       "profile": "jira"
     },
@@ -435,7 +435,7 @@
       "agent": "rafif.taqiuddin",
       "kegiatan": "UAT",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "UAT",
       "profile": "jira"
     },
@@ -444,7 +444,7 @@
       "agent": "rafif.taqiuddin",
       "kegiatan": "SIT",
       "status": "Done",
-      "tanggal": "2026-12-29",
+      "tanggal": "2026-12-30",
       "detail": "SIT",
       "profile": "jira"
     }
