@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:58:25.649098",
+  "updated_at": "2026-12-30T11:13:25.806049",
   "source": "5174 / run_daily.sh",
   "active_tasks": [
     {
@@ -144,7 +144,7 @@
       "name": "Ian",
       "role": "AI Agent",
       "active_tasks": 6,
-      "last_sync": "2026-12-30T10:58:25.649102"
+      "last_sync": "2026-12-30T11:13:25.806054"
     }
   ]
 }
