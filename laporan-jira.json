@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:33:54.125811",
+  "updated_at": "2026-12-31T11:48:56.394176",
   "source": "5174 / run_daily.sh",
   "active_tasks": [
     {
@@ -43,13 +43,167 @@
       "status": "In Progress",
       "assignee": "fransiscus.deddy",
       "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-963",
+      "title": "54/BAU/XII-2026 - reporting BI Domestik & Crossborder",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-964",
+      "title": "55/BAU/XII-2026 - reporting Gita transaksi <100K n >100K",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-965",
+      "title": "56/BAU/XII-2026 - reporting HG",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-966",
+      "title": "57/BAU/XII-2026 - \u2060reporting TGP",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-967",
+      "title": "58/BAU/XII-2026 - reporting disbursment ulfah",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-968",
+      "title": "59/BAU/XII-2026 - data nobu nanas",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-969",
+      "title": "60/BAU/XII-2026 - \u2060reporting rekon disbursment tgl 04 & 10 Des ulfah",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-970",
+      "title": "61/BAU/XII-2026 - reporting BI compliance",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-971",
+      "title": "62/BAU/XII-2026 -  reset email-email yang sdh keluar",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-972",
+      "title": "63/BAU/XII-2026 -  reset password apple id pak hendri",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-973",
+      "title": "64/BAU/XII-2026 - analisa data ko naga magnetopay",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-974",
+      "title": "65/BAU/XII-2026 - tarik ulang data ulfah",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-975",
+      "title": "66/BAU/XII-2026 - reporting BI Domestik & Crossborder",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-976",
+      "title": "67/BAU/XII-2026 - \u2060reporting Gita transaksi <100K n >100K",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-977",
+      "title": "68/BAU/XII-2026 - reporting HG",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-978",
+      "title": "69/BAU/XII-2026 - reporting TGP",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-979",
+      "title": "70/BAU/XII-2026 - reporting disbursment ulfah",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-980",
+      "title": "71/BAU/XII-2026 - Revisi data nobu dari sftp",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-981",
+      "title": "72/BAU/XII-2026 - rekon data ko naga magneto",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-982",
+      "title": "73/BAU/XII-2026 - rekon data ko naga magneto",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-983",
+      "title": "74/BAU/XII-2026 - meeting all division dengan tim compliance",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-984",
+      "title": "75/BAU/XII-2026 - penarikan data all merchant sampai dengan tgl 25 (on proccess)",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
     }
   ],
   "dashboard": {
-    "total": 6,
+    "total": 28,
     "todo": 1,
     "in_progress": 4,
-    "done": 1
+    "done": 23
   },
   "board": [
     {
@@ -92,6 +246,160 @@
       "title": "Deploy production",
       "status": "In Progress",
       "assignee": "fransiscus.deddy",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-963",
+      "title": "54/BAU/XII-2026 - reporting BI Domestik & Crossborder",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-964",
+      "title": "55/BAU/XII-2026 - reporting Gita transaksi <100K n >100K",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-965",
+      "title": "56/BAU/XII-2026 - reporting HG",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-966",
+      "title": "57/BAU/XII-2026 - \u2060reporting TGP",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-967",
+      "title": "58/BAU/XII-2026 - reporting disbursment ulfah",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-968",
+      "title": "59/BAU/XII-2026 - data nobu nanas",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-969",
+      "title": "60/BAU/XII-2026 - \u2060reporting rekon disbursment tgl 04 & 10 Des ulfah",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-970",
+      "title": "61/BAU/XII-2026 - reporting BI compliance",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-971",
+      "title": "62/BAU/XII-2026 -  reset email-email yang sdh keluar",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-972",
+      "title": "63/BAU/XII-2026 -  reset password apple id pak hendri",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-973",
+      "title": "64/BAU/XII-2026 - analisa data ko naga magnetopay",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-974",
+      "title": "65/BAU/XII-2026 - tarik ulang data ulfah",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-975",
+      "title": "66/BAU/XII-2026 - reporting BI Domestik & Crossborder",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-976",
+      "title": "67/BAU/XII-2026 - \u2060reporting Gita transaksi <100K n >100K",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-977",
+      "title": "68/BAU/XII-2026 - reporting HG",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-978",
+      "title": "69/BAU/XII-2026 - reporting TGP",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-979",
+      "title": "70/BAU/XII-2026 - reporting disbursment ulfah",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-980",
+      "title": "71/BAU/XII-2026 - Revisi data nobu dari sftp",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-981",
+      "title": "72/BAU/XII-2026 - rekon data ko naga magneto",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-982",
+      "title": "73/BAU/XII-2026 - rekon data ko naga magneto",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-983",
+      "title": "74/BAU/XII-2026 - meeting all division dengan tim compliance",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-984",
+      "title": "75/BAU/XII-2026 - penarikan data all merchant sampai dengan tgl 25 (on proccess)",
+      "status": "Done",
+      "assignee": "arif.amru",
       "updated": "2026-12-31"
     }
   ],
@@ -137,14 +445,168 @@
       "status": "In Progress",
       "assignee": "fransiscus.deddy",
       "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-963",
+      "title": "54/BAU/XII-2026 - reporting BI Domestik & Crossborder",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-964",
+      "title": "55/BAU/XII-2026 - reporting Gita transaksi <100K n >100K",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-965",
+      "title": "56/BAU/XII-2026 - reporting HG",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-966",
+      "title": "57/BAU/XII-2026 - \u2060reporting TGP",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-967",
+      "title": "58/BAU/XII-2026 - reporting disbursment ulfah",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-968",
+      "title": "59/BAU/XII-2026 - data nobu nanas",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-969",
+      "title": "60/BAU/XII-2026 - \u2060reporting rekon disbursment tgl 04 & 10 Des ulfah",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-970",
+      "title": "61/BAU/XII-2026 - reporting BI compliance",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-971",
+      "title": "62/BAU/XII-2026 -  reset email-email yang sdh keluar",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-972",
+      "title": "63/BAU/XII-2026 -  reset password apple id pak hendri",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-973",
+      "title": "64/BAU/XII-2026 - analisa data ko naga magnetopay",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-974",
+      "title": "65/BAU/XII-2026 - tarik ulang data ulfah",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-975",
+      "title": "66/BAU/XII-2026 - reporting BI Domestik & Crossborder",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-976",
+      "title": "67/BAU/XII-2026 - \u2060reporting Gita transaksi <100K n >100K",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-977",
+      "title": "68/BAU/XII-2026 - reporting HG",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-978",
+      "title": "69/BAU/XII-2026 - reporting TGP",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-979",
+      "title": "70/BAU/XII-2026 - reporting disbursment ulfah",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-980",
+      "title": "71/BAU/XII-2026 - Revisi data nobu dari sftp",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-981",
+      "title": "72/BAU/XII-2026 - rekon data ko naga magneto",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-982",
+      "title": "73/BAU/XII-2026 - rekon data ko naga magneto",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-983",
+      "title": "74/BAU/XII-2026 - meeting all division dengan tim compliance",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "SCRUM-984",
+      "title": "75/BAU/XII-2026 - penarikan data all merchant sampai dengan tgl 25 (on proccess)",
+      "status": "Done",
+      "assignee": "arif.amru",
+      "updated": "2026-12-31"
     }
   ],
   "ai_team": [
     {
       "name": "Ian",
       "role": "AI Agent",
-      "active_tasks": 6,
-      "last_sync": "2026-12-31T11:33:54.125815"
+      "active_tasks": 28,
+      "last_sync": "2026-12-31T11:48:56.394187"
     }
   ]
 }
