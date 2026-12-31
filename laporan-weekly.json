@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:58:35.219167+07:00",
+  "updated_at": "2026-12-31T09:34:27.959464+07:00",
   "tanggal": "2026-12-31",
   "_periode": "WEEKLY - 7 hari terakhir (semua sprint, real Jira)",
   "_source": "Jira real via project = SCRUM AND updated >= -7d ORDER BY updated DESC",
