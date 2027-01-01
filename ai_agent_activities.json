@@ -41,7 +41,7 @@
       "tanggal": "2027-01-01",
       "agent": "Faisal",
       "kegiatan": "Review dan approve",
-      "status": "To Do",
+      "status": "Done",
       "hasil": "3 issue In Progress nunggu review",
       "bukti": "SCRUM-548 Integrasi; SCRUM-756 Integrasi Apps; SCRUM-924 Deploy production",
       "jam": "23:15:00"

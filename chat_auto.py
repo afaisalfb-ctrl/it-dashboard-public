@@ -39,6 +39,17 @@ try:
     con.close()
 except Exception as e:
     print('gagal baca kanban', e)
+
+# 3) Ringkasan harian Jira dari laporan.json
+try:
+    lap = json.loads((base/'laporan.json').read_text())
+    sm = lap.get('summary', {})
+    terbuka = [t for t in lap.get('active_tasks', []) if t.get('status') != 'Done']
+    daftar = '; '.join(f"{t.get('id')} {t.get('title')} ({t.get('status')}, {t.get('assignee')})" for t in terbuka[:10])
+    ts = datetime.datetime.fromisoformat(lap['updated_at']).timestamp()
+    tambah(ts, 'Budi', f"Update Jira {lap.get('tanggal')}: {sm.get('done')} Done, {sm.get('in_progress')} In Progress, {sm.get('todo')} To Do dari {sm.get('total')} issue. Terbuka: {daftar or 'tidak ada'}")
+except Exception as e:
+    print('gagal baca laporan', e)
 pesan.sort(key=lambda x: x[0])
 chat = [p for _, p in pesan][-50:]
 (base/'chat_log.json').write_text(json.dumps({'chat': chat}, indent=2, ensure_ascii=False))
